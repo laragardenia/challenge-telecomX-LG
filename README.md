@@ -46,6 +46,11 @@ O projeto foi construído para ser executado no ambiente Google Colab. Para repr
 
 Com base na análise exploratória, foi identificado que a empresa perde **26.6%** de sua base. O **perfil crítico** de cancelamento concentra-se em clientes novos (até 10 meses), com **contratos mensais**, usuários de **fibra óptica** e que pagam via **cheque eletrônico**. A recomendação estratégica foca na migração desses clientes para planos anuais e métodos de pagamento automáticos.
 
+---
+> 🔜 **Aviso:** O projeto continua! Para ver a aplicação de Inteligência Artificial e a criação dos modelos preditivos, acesse o repositório do **[Telecom X - Parte 2 ](https://github.com/laragardenia/challenge-telecomX-pt2-LG)**.
+---
+
+
 ## 👩‍💻 Autora
 
 Desenvolvido por **Lara Gardenia Alves Rodrigues**.
